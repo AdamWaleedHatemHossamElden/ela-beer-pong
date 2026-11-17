@@ -1,0 +1,34 @@
+// Append a tournament here after checking its final placements.
+// Each entry is one published place and its team(s).
+const tournaments = [
+  { date: "2026-10-13", bracket: "fwqdtl6f", places: {
+    1: ["Beercelona FC"], 2: ["Hangover 96"], 3: ["drinkchester united"],
+    4: ["the chugging cunts"], 5: ["Los Santos"], 6: ["Masala"],
+    7: ["rufus", "chayas"],
+    9: ["Kundy", "Ailisa", "scolimki", "Splash", "Sex & M", "canarini", "Tanti", "Cabo"]
+  }},
+  { date: "2026-10-20", bracket: "mco6v3zi", places: {
+    1: ["Glukoules"], 2: ["Mainzaaaa"], 3: ["Spicy Girls"],
+    4: ["Fuck Trianon"], 5: ["Nett hier"], 6: ["Manochocho"],
+    7: ["Masala", "Martin Daniel"],
+    9: ["pipifus", "Lumf Ultras", "FastSnails", "Pipi", "team maria", "Dream team", "La Grange", "Piwo Kurwa"]
+  }},
+  { date: "2026-10-27", bracket: "vufakmfs", places: {
+    1: ["Dilfs"], 2: ["Legen"], 3: ["Gin Tonic"],
+    4: ["padopaida"], 5: ["sarcasm team"], 6: ["mogwai"],
+    7: ["fnf malakis", "daje team"],
+    9: ["pong hub", "quesitos", "megtozc", "spice and sugar", "los santos", "GNY", "beercelona fc", "ottoman empire"]
+  }},
+  { date: "2026-11-03", bracket: "vz30v7fj", places: {
+    1: ["Finning"], 2: ["Napa Lovers"], 3: ["Yullia"],
+    4: ["Quesitos"], 5: ["Tsougrana"], 6: ["Kurva"],
+    7: ["Kaasmandje", "Vlathene"],
+    9: ["Schalke", "The ouzo gang", "Shaniqua", "Canarini", "ChugLight", "Los Santos", "Menelaoi", "Torino"]
+  }},
+  { date: "2026-11-10", bracket: "ojapvax6", places: {
+    1: ["Tsougrana"], 2: ["Shrek and Donkey"], 3: ["Piwo Kurwa"],
+    4: ["Gorgeous Girls"], 5: ["Schwans is mein arch"], 6: ["Chug Norris"],
+    7: ["Sessame street", "Tonipitoni"],
+    9: ["Kirikiki", "Team Leon", "Spata", "Cigi Ciganyok", "Centerbacks", "Gin Tonic", "Drosopoulou", "Value Stock"]
+  }}
+];

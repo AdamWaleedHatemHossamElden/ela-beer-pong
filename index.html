@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070d21">
+  <meta name="description" content="Tuesday Beer Pong results and the season leaderboard from Erasmus Life Athens.">
+  <title>Beer Pong Tournament | Erasmus Life Athens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="results.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home"><span class="mark" aria-hidden="true">ELA</span><span>Erasmus Life<br>Athens</span></a>
+      <nav aria-label="Main"><a href="#leaderboard">Leaderboard</a><a href="#results">Weekly results</a></nav>
+    </div>
+  </header>
+  <main id="home" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Tuesday nights · Athens</p>
+        <h1 id="hero-title">Beer Pong<span>Tournament</span></h1>
+        <a class="cta" href="#leaderboard">View leaderboard <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section id="leaderboard" class="section" aria-labelledby="leader-title">
+      <div class="section-head">
+        <div><p class="eyebrow">2026 season</p><h2 id="leader-title">Season leaderboard</h2></div>
+        <p id="season-summary" class="muted"></p>
+      </div>
+      <div id="podium" class="podium"></div>
+      <div class="panel">
+        <div class="table-controls">
+          <label class="search-label" for="team-search">Find a team</label>
+          <input id="team-search" type="search" placeholder="Search team name" autocomplete="off">
+        </div>
+        <table>
+          <thead><tr><th scope="col">Rank</th><th scope="col">Team</th><th scope="col">Scoring nights</th><th scope="col">Points</th></tr></thead>
+          <tbody id="season-rows"></tbody>
+        </table>
+        <p id="search-status" class="table-status" role="status"></p>
+        <button id="show-all" type="button" aria-controls="season-rows" aria-expanded="false">Show all teams</button>
+      </div>
+    </section>
+    <section id="results" class="section" aria-labelledby="results-title">
+      <div class="section-head">
+        <div><p class="eyebrow">Tournament archive</p><h2 id="results-title">Weekly results</h2></div>
+        <div class="week-control"><label for="week">Tournament date</label><select id="week"></select></div>
+      </div>
+      <div class="panel">
+        <div class="week-head"><h3 id="week-title"></h3><a id="bracket-link" href="https://challonge.com/">View Challonge bracket ↗</a></div>
+        <table aria-labelledby="week-title">
+          <thead><tr><th scope="col">Place</th><th scope="col">Team</th><th scope="col">Points</th></tr></thead>
+          <tbody id="week-rows"></tbody>
+        </table>
+      </div>
+      <details class="scoring">
+        <summary>How points work</summary>
+        <p>1st earns 10 points, 2nd earns 7, 3rd earns 5, 4th earns 3, and 5th earns 2. Every team placed 6th to 10th earns 1 point, including teams tied at the same place. Teams with equal season points share a rank.</p>
+      </details>
+    </section>
+    <noscript><p>Enable JavaScript to view the tournament results and leaderboard.</p></noscript>
+  </main>
+  <footer class="wrap">Erasmus Life Athens · Tuesday Beer Pong</footer>
+</body>
+</html>
