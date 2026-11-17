@@ -25,10 +25,9 @@ h1, h2, h3, p { margin: 0; }
 .top-inner, nav, .brand { display: flex; align-items: center; }
 .top-inner { min-height: 70px; justify-content: space-between; gap: 15px; }
 .brand { gap: 10px; color: white; text-decoration: none; font-size: .82rem; font-weight: 700; line-height: 1.12; }
-.mark {
-  display: grid; place-items: center; width: 36px; height: 36px;
-  border: 1px solid #57d6ff; border-radius: 50%; color: var(--cyan);
-  font: 800 1rem "Barlow Condensed", sans-serif;
+.brand-logo {
+  display: block; width: 54px; height: 54px; flex: none;
+  border: 1px solid #507eaf; border-radius: 12px;
 }
 nav { gap: clamp(12px, 4vw, 32px); }
 nav a { text-decoration: none; color: #e0ebff; font-size: .88rem; font-weight: 700; }
