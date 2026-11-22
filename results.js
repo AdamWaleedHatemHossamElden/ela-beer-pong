@@ -32,7 +32,7 @@ const tournaments = [
     9: ["Kirikiki", "Team Leon", "Spata", "Cigi Ciganyok", "Centerbacks", "Gin Tonic", "Drosopoulou", "Value Stock"]
   }},
   { date: "2026-11-17", bracket: "xzdxdxie", places: {
-    1: ["Die Haider"], 2: ["Finning"], 3: ["Kikirikki"],
+    1: ["Die Haider"], 2: ["Finning"], 3: ["Kirikiki"],
     4: ["FnF Malakis"], 5: ["Bad Bunnies"], 6: ["Los Santos"],
     7: ["Motinie", "Cigi Ciganyok"],
     9: ["Polacy", "Real Mandrid", "Sparta", "FC Chatillon", "Daje", "Babushka", "Schwanz is mein arsch", "Les Blondes"]
