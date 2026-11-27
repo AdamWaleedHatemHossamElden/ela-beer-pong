@@ -36,5 +36,11 @@ const tournaments = [
     4: ["FnF Malakis"], 5: ["Bad Bunnies"], 6: ["Los Santos"],
     7: ["Motinie", "Cigi Ciganyok"],
     9: ["Polacy", "Real Mandrid", "Sparta", "FC Chatillon", "Daje", "Babushka", "Schwanz is mein arsch", "Les Blondes"]
+  }},
+  { date: "2026-11-24", bracket: "r47g8l2p", places: {
+    1: ["Phineas and Ferb"], 2: ["Team Berlin"], 3: ["Retardi"],
+    4: ["Masala"], 5: ["FCTWENTE"], 6: ["Vino"],
+    7: ["PNJ", "Cutting Onions"],
+    9: ["Tombo", "Monastiraki", "MDS", "Crussader", "Bizou Bizou", "GG", "Gin Tonic", "Blondies"]
   }}
 ];
