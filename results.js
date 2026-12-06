@@ -42,5 +42,12 @@ const tournaments = [
     4: ["Masala"], 5: ["FCTWENTE"], 6: ["Vino"],
     7: ["PNJ", "Cutting Onions"],
     9: ["Tombo", "Monastiraki", "MDS", "Crussader", "Bizou Bizou", "GG", "Gin Tonic", "Blondies"]
+  }},
+  { date: "2026-12-01", bracket: "ul5cdi0q", places: {
+    1: ["Rimming"], 2: ["Sho Popaplo"], 3: ["Kiwi Mcdonald"],
+    // Recorded as "team Finning" in this bracket.
+    4: ["Finning"], 5: ["Los Santos"], 6: ["Piwo Kurwa"],
+    7: ["Quesitos", "Mangiabanane"],
+    9: ["Tubie Blondies", "Eduard", "Tsougrana", "Los Pajeros", "Torino", "Viktoria bakery", "Keo", "Jingle Rock"]
   }}
 ];
