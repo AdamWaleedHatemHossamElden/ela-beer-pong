@@ -1,72 +1,159 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070d21">
-  <meta name="description" content="Tuesday Beer Pong results and the season leaderboard from Erasmus Life Athens.">
-  <title>Beer Pong Tournament | Erasmus Life Athens</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="assets/ela-logo.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="results.js" defer></script>
-  <script src="app.js" defer></script>
-</head>
-<body>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="#home"><img class="brand-logo" src="assets/ela-logo.png" alt="" width="54" height="54"><span>Erasmus Life<br>Athens</span></a>
-      <nav aria-label="Main"><a href="#leaderboard">Leaderboard</a><a href="#results">Weekly results</a></nav>
-    </div>
-  </header>
-  <main id="home" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Tuesday nights · Athens</p>
-        <h1 id="hero-title">Beer Pong<span>Tournament</span></h1>
-        <a class="cta" href="#leaderboard">View leaderboard <span aria-hidden="true">↓</span></a>
-      </div>
-    </section>
-    <section id="leaderboard" class="section" aria-labelledby="leader-title">
-      <div class="section-head">
-        <div><p class="eyebrow">2026 season</p><h2 id="leader-title">Season leaderboard</h2></div>
-        <p id="season-summary" class="muted"></p>
-      </div>
-      <div id="podium" class="podium"></div>
-      <div class="panel">
-        <div class="table-controls">
-          <label class="search-label" for="team-search">Find a team</label>
-          <input id="team-search" type="search" placeholder="Search team name" autocomplete="off">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="assets/ela-logo.png" />
+    <meta name="theme-color" content="#080f20" />
+    <meta
+      name="description"
+      content="Tuesday Beer Pong in Athens. Find your team, track season points and explore the weekly winners from Erasmus Life Athens."
+    />
+    <title>Beer Pong | Erasmus Life Athens</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=2" />
+    <script src="results.js" defer></script>
+    <script src="season.js?v=2" defer></script>
+    <script src="app.js?v=2" defer></script>
+    <script src="graphic.js?v=2" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div><img id="logo" src="assets/ela-logo.png" alt="" />Erasmus Life Athens</div>
+        <div class="actions">
+          <button class="guide" id="guide" aria-label="Points guide">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M9 9a3 3 0 1 1 4 3q-1 .4-1 2M12 17v.1" /></svg
+            ><span>Points guide</span>
+          </button>
+          <button id="share" class="action">
+            <svg viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M5 11H3v10h18V11h-2" /></svg
+            ><span>Share<span class="wide"> standings</span></span>
+          </button>
         </div>
-        <table>
-          <thead><tr><th scope="col">Rank</th><th scope="col">Team</th><th scope="col">Scoring nights</th><th scope="col">Points</th></tr></thead>
-          <tbody id="season-rows"></tbody>
-        </table>
-        <p id="search-status" class="table-status" role="status"></p>
-        <button id="show-all" type="button" aria-controls="season-rows" aria-expanded="false">Show all teams</button>
       </div>
-    </section>
-    <section id="results" class="section" aria-labelledby="results-title">
-      <div class="section-head">
-        <div><p class="eyebrow">Tournament archive</p><h2 id="results-title">Weekly results</h2></div>
-        <div class="week-control"><label for="week">Tournament date</label><select id="week"></select></div>
+    </header>
+    <div class="banner">
+      <div class="wrap">
+        <p class="kicker"><span id="year"></span></p>
+        <h1>BEER <span>PONG</span></h1>
+        <div class="winner">
+          <svg viewBox="0 0 24 24">
+            <path d="M6 3h12v5c0 10-12 10-12 0zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 4v5m-4 0h8" /></svg
+          ><span id="winner"></span>
+        </div>
       </div>
-      <div class="panel">
-        <div class="week-head"><h3 id="week-title"></h3><a id="bracket-link" href="https://challonge.com/">View Challonge bracket ↗</a></div>
-        <table aria-labelledby="week-title">
-          <thead><tr><th scope="col">Place</th><th scope="col">Team</th><th scope="col">Points</th></tr></thead>
-          <tbody id="week-rows"></tbody>
-        </table>
+    </div>
+    <noscript>Enable JavaScript to see the standings and results.</noscript>
+    <main data-tab="season">
+      <nav aria-label="Tournament views">
+        <div class="wrap tabs">
+          <button aria-pressed="true" aria-controls="season" data-view="season">
+            Standings<span class="desktop"> &amp; results</span>
+          </button>
+          <button aria-pressed="false" aria-controls="weekly" data-view="weekly">Results</button>
+          <button aria-pressed="false" aria-controls="fame" data-view="fame">Hall of Fame</button>
+          <button aria-pressed="false" aria-controls="records" data-view="records">
+            <span class="desktop">Season </span><span class="stats-label">Stats</span>
+          </button>
+        </div>
+      </nav>
+      <div class="wrap content">
+        <section id="season">
+          <div class="title">
+            <div>
+              <h2>Season standings</h2>
+              <p id="subtitle"></p>
+            </div>
+            <label class="search"
+              ><svg viewBox="0 0 24 24">
+                <circle cx="10" cy="10" r="7" />
+                <path d="M15 15l6 6" /></svg
+              ><input type="search" aria-label="Find your team" id="find" placeholder="Find your team"
+            /></label>
+          </div>
+          <div id="pinned" hidden></div>
+          <div class="panel">
+            <div class="grid head">
+              <span>Rank</span
+              ><span title="Positions gained or lost since last tournament">Move</span>Team<span
+                class="nights"
+                >Nights</span
+              ><span id="last"></span
+              ><span class="pts" style="font: inherit; letter-spacing: inherit">Pts</span>
+            </div>
+            <div id="all"></div>
+            <p id="empty" role="status" hidden>No scoring teams found. Try a shorter name.</p>
+            <button id="toggle" class="more" aria-controls="all"></button>
+          </div>
+          <p class="hint">
+            Tap a team for its scoring history or select the star to pin your favourite.
+          </p>
+          <p role="status" id="save-note"></p>
+        </section>
+        <section id="weekly">
+          <div class="title">
+            <h2>Weekly results</h2>
+            <select id="date" aria-label="Tournament date"></select>
+          </div>
+          <div class="panel">
+            <div class="head grid">
+              <span>Place</span>Team<span style="text-align: right">Pts</span>
+            </div>
+            <div id="results"></div>
+            <a class="more" target="_blank" rel="noopener" id="link">Full bracket on Challonge ↗</a>
+          </div>
+        </section>
+        <section id="fame" hidden>
+          <div class="title">
+            <div>
+              <h2>Hall of Fame</h2>
+              <p>Every Tuesday champion, newest first</p>
+            </div>
+          </div>
+          <div id="champions" class="cards"></div>
+        </section>
+        <section id="records" hidden>
+          <div class="title">
+            <div>
+              <h2>Season statistics</h2>
+              <p id="span"></p>
+            </div>
+          </div>
+          <div id="highlights" class="cards"></div>
+        </section>
       </div>
-      <details class="scoring">
-        <summary>How points work</summary>
-        <p>1st earns 10 points, 2nd earns 7, 3rd earns 5, 4th earns 3, and 5th earns 2. Every team placed 6th to 10th earns 1 point, including teams tied at the same place. Teams with equal season points share a rank.</p>
-      </details>
-    </section>
-    <noscript><p>Enable JavaScript to view the tournament results and leaderboard.</p></noscript>
-  </main>
-  <footer class="wrap">Erasmus Life Athens · Tuesday Beer Pong</footer>
-</body>
+    </main>
+    <dialog id="detail" aria-labelledby="team">
+      <div class="line">
+        <h2 id="team"></h2>
+        <button class="close" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6" /></svg>
+        </button>
+      </div>
+      <p id="stats"></p>
+      <button id="pin" class="action" hidden></button>
+      <div id="list"></div>
+    </dialog>
+    <dialog id="export" aria-labelledby="share-title">
+      <div class="line">
+        <h2 id="share-title">Share standings</h2>
+        <button class="close" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6" /></svg>
+        </button>
+      </div>
+      <label class="line">Standings after<select id="as-of"></select></label>
+      <img id="preview" alt="Weekly standings graphic" hidden />
+      <p id="share-status" role="status"></p>
+      <div class="line">
+        <a id="download" class="action" hidden>Download PNG</a
+        ><button id="native" class="action" hidden>Share image</button>
+      </div>
+    </dialog>
+  </body>
 </html>
