@@ -49,5 +49,11 @@ const tournaments = [
     4: ["Finning"], 5: ["Los Santos"], 6: ["Piwo Kurwa"],
     7: ["Quesitos", "Mangiabanane"],
     9: ["Tubie Blondies", "Eduard", "Tsougrana", "Los Pajeros", "Torino", "Viktoria bakery", "Keo", "Jingle Rock"]
+  }},
+  { date: "2026-12-08", bracket: "ws10alln", places: {
+    1: ["Sturm Graz"], 2: ["Nasitje"], 3: ["Two Boys one Cup"],
+    4: ["Tsougrana"], 5: ["Finning"], 6: ["Orphans"],
+    7: ["Team Dinamita", "Forro 2"],
+    9: ["Six Seven", "Tequila", "Riga", "Gin tonic", "Gyrosmos", "Petas", "Cigi Ciganyok", "ela malaka"]
   }}
 ];
