@@ -55,5 +55,11 @@ const tournaments = [
     4: ["Tsougrana"], 5: ["Finning"], 6: ["Orphans"],
     7: ["Team Dinamita", "Forro 2"],
     9: ["Six Seven", "Tequila", "Riga", "Gin tonic", "Gyrosmos", "Petas", "Cigi Ciganyok", "ela malaka"]
+  }},
+  { date: "2026-12-15", bracket: "s51jho42", places: {
+    1: ["Tsougrana"], 2: ["Six Seven"], 3: ["FC Beercelona"],
+    4: ["Gyrosmos"], 5: ["Piwo"], 6: ["Natuurlischen Looksmasters"],
+    7: ["Filly", "Chug Norris"],
+    9: ["Hangover 96", "Ela Malaka", "Dynamita", "Tripple G", "South Tyrol", "Prievitza", "Bacalhau", "Ramona Pechugona"]
   }}
 ];
